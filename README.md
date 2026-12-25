@@ -1,12 +1,13 @@
-# 📊 Job Market Analysis | Data Science Job Market Trends
 
-## 📌 Overview
+# 📊 Job Market Analysis – Data Science Job Market Trends
 
-This project focuses on analyzing Data Science-related job market trends to identify hiring patterns, salary distributions, in-demand technical skills, job roles, and industry-wise recruitment.
+## 📌 Project Overview
 
-The project involves data cleaning and preprocessing using Python and Pandas, followed by data analysis and visualization using Microsoft Power BI.
+This project focuses on analyzing Data Science-related job market trends to understand hiring patterns, salary distributions, in-demand technical skills, job roles, and industry-wise recruitment.
 
-An interactive dashboard was developed to present meaningful insights into the Data Science job market and help understand the skills, qualifications, salaries, and locations preferred by employers.
+The project uses **Python, Pandas, and NumPy** for data cleaning, preprocessing, and exploratory data analysis (EDA), followed by **Microsoft Power BI** for interactive dashboard development and visualization.
+
+The objective is to identify important job market patterns and provide meaningful insights into the skills, salaries, job roles, and locations preferred by employers.
 
 ## 🎯 Project Objectives
 
@@ -16,23 +17,21 @@ An interactive dashboard was developed to present meaningful insights into the D
 - Identify the most demanded technical skills.
 - Analyze industry-wise hiring trends.
 - Understand the relationship between education levels and salaries.
-- Build an interactive Power BI dashboard to visualize insights.
+- Develop an interactive Power BI dashboard to visualize insights.
 
 ## 📂 Dataset Information
 
 The dataset was collected from a SQL database and converted into CSV format for analysis.
 
-| Description | Details |
+| Dataset Details | Information |
 |---|---|
+| Original Dataset | 742 Rows × 41 Columns |
+| Cleaned Dataset | 742 Rows × 42 Columns |
 | Domain | Data Science Job Market |
-| Original Records | 742 |
-| Original Columns | 41 |
-| Cleaned Records | 742 |
-| Cleaned Columns | 42 |
-| Data Format | CSV |
-| Data Source | SQL Database |
+| Format | CSV |
+| Source | SQL Database |
 
-### Important Dataset Attributes
+### Important Attributes
 
 - Job Title
 - Salary Estimate
@@ -47,53 +46,76 @@ The dataset was collected from a SQL database and converted into CSV format for 
 
 ## 🛠️ Technologies Used
 
-- **Python** – Data processing and analysis.
-- **Pandas** – Data cleaning and manipulation.
-- **NumPy** – Numerical operations.
-- **Jupyter Notebook** – Development and analysis environment.
-- **Microsoft Power BI** – Dashboard development and visualization.
-- **GitHub** – Project documentation and version control.
+| Technology | Purpose |
+|---|---|
+| Python | Data processing and analysis |
+| Pandas | Data cleaning and manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Jupyter Notebook | Analysis environment |
+| Microsoft Power BI | Interactive dashboard |
+| GitHub | Project documentation and version control |
 
 ## 🔄 Project Workflow
 
-### 1. Data Collection
-- Imported the original job market dataset in CSV format.
-- Examined the dataset structure, attributes, and data types.
+### 1. Library Imports
+Imported the required Python libraries for data manipulation, numerical operations, and visualization.
 
-### 2. Data Cleaning and Preprocessing
+### 2. Data Loading
+Imported the original CSV dataset into Python using Pandas.
 
-Performed data cleaning and preprocessing using Python and Pandas.
+### 3. Initial Data Inspection
+- Examined dataset dimensions.
+- Checked column names and data types.
+- Generated descriptive statistics.
+- Inspected numerical and categorical attributes.
 
-Operations included:
+### 4. Missing Values and Invalid Values
+- Identified missing values.
+- Checked invalid entries.
+- Examined `-1` placeholder values.
 
-- Identifying missing and invalid values.
-- Handling `-1` values in multiple columns.
-- Cleaning salary-related columns.
-- Creating new salary attributes:
-  - `min_salary`
-  - `max_salary`
-  - `avg_salary`
-- Extracting state information from the location column.
-- Processing job titles and technical skill attributes.
-- Exporting the cleaned dataset as `cleaned_jobs.csv`.
+### 5. Data Cleaning
+- Removed duplicate records.
+- Standardized column names and text values.
+- Handled missing-value markers.
+- Prepared data for further analysis.
 
-### 3. Exploratory Data Analysis
+### 6. Salary Preprocessing
+- Processed salary-related columns.
+- Created `min_salary`, `max_salary`, and `avg_salary`.
+- Calculated missing average salary values where possible.
 
-Analyzed the dataset to understand:
+### 7. Feature Extraction
+- Extracted state information from job locations.
+- Prepared job role and company attributes.
+- Identified technical skill indicator columns.
 
-- Job openings across different states.
-- Average salary comparisons across states.
+### 8. Exploratory Data Analysis (EDA)
+Analyzed:
+- Job openings by state.
 - Most demanded job roles.
+- Industry-wise hiring.
+- Average salary by job role.
+- Technical skill requirements.
+- Education and salary relationships.
+
+### 9. Data Visualization
+Created visualizations to understand:
+- State-wise job distribution.
+- Job role demand.
 - Most required technical skills.
-- Industry-wise hiring trends.
-- Salary comparisons across job roles.
-- Relationship between education levels and salaries.
+- Average salary comparisons.
+- Industry-wise job distribution.
 
-### 4. Power BI Dashboard
+### 10. Exporting the Cleaned Dataset
+Exported the processed dataset into CSV format for further analysis and Power BI dashboard development.
 
-Imported the cleaned dataset into Microsoft Power BI and developed an interactive dashboard.
+## 📊 Power BI Dashboard
 
-The dashboard contains:
+Developed an interactive dashboard using Microsoft Power BI.
+
+### Dashboard Components
 
 - Total Jobs
 - Average Salary
@@ -101,92 +123,25 @@ The dashboard contains:
 - Jobs by State
 - Most Demanded Job Roles
 - Most Required Skills
-- Average Salary by Job Roles
+- Average Salary by Job Role
 - Industry-wise Hiring Analysis
 - State Filter / Slicer
 
-## 📊 Dashboard Preview
+## 📸 Dashboard Preview
 
 ![Job Market Analysis Dashboard](Dashboard%20Visualization.webp)
 
-The dashboard provides an interactive overview of job openings, salary trends, technical skills, job roles, and industry-wise hiring patterns.
-
 ## 🔍 Key Insights
 
-**1. Most Demanded Job Role**
-
-Data Scientist is the most demanded job role, with 313 job openings.
-
-**2. Top Hiring State**
-
-California (CA) has the highest number of job openings, with 152 postings.
-
-**3. Most Required Technical Skills**
-
-Python is the most required skill, followed by Excel and SQL.
-
-| Technical Skill | Job Postings |
-|---|---:|
-| Python | 392 |
-| Excel | 388 |
-| SQL | 380 |
-| AWS | 176 |
-
-**4. Salary Trends**
-
-Director and Machine Learning Engineer roles have higher average salaries among the job roles analyzed.
-
-**5. Industry-wise Hiring**
-
-Multiple industries are actively hiring Data Science professionals, with IT and Software industries showing significant hiring activity.
-
-**6. Education and Salary**
-
-Higher education levels are associated with better average salary packages in the analyzed dataset.
+1. **Most Demanded Job Role:** Data Scientist leads with 313 job postings.
+2. **Top Hiring State:** California (CA) has the highest number of job openings, with 152 postings.
+3. **Most Required Skills:** Python leads with 392 postings, followed by Excel (388) and SQL (380).
+4. **Salary Trends:** Director and Machine Learning Engineer roles have higher average salaries among the analyzed roles.
+5. **Industry Demand:** Multiple industries actively recruit Data Science professionals.
+6. **Education and Salary:** Higher education levels are associated with better average salary packages in the dataset.
 
 ## 📈 Dashboard KPIs
 
 | KPI | Value |
 |---|---:|
-| Total Jobs | 742 |
-| Average Salary | 101.48K |
-| Total Companies | 343 |
-| Highest Hiring State | California |
-| Most Demanded Role | Data Scientist |
-
-## 📁 Repository Structure
-
-```text
-Job-Market-Analysis/
-│
-├── README.md
-│
-├── Dataset/
-│   ├── job_market_analysis.csv
-│   └── cleaned_jobs.csv
-│
-├── PowerBI/
-│   └── Job_Market_Analysis.pbix
-│
-├── Dashboard/
-│   └── Dashboard Visualization.webp
-│
-└── Report/
-    └── Report.pdf
-```
-
-## 🏁 Conclusion
-
-This project provides an analysis of Data Science-related job market trends through data cleaning, preprocessing, exploratory analysis, and interactive visualization.
-
-By combining Python and Power BI, the project identifies important hiring patterns, salary distributions, in-demand technical skills, and industry-wise recruitment trends.
-
-The interactive dashboard presents these findings in an easy-to-understand format, providing useful insights for job seekers and organizations.
-
----
-
-**Project Domain:** Data Analytics / Data Science
-
-**Tools:** Python | Pandas | NumPy | Jupyter Notebook | Power BI
-
-⭐ If you find this project useful, feel free to explore the repository and share your feedback!
+| Total Jobs
